@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Alex Johnson",
+        "age": 32,
+        "country": "Germany",
+        "email": "alex.johnson@example.com",
+        "skills": [
+            "Python",
+            "SQL",
+            "Pandas"
+        ],
+        "experience_years": 6,
+        "is_active": true
+    },
+    {
+        "id": 2,
+        "name": "Sara Williams",
+        "age": 27,
+        "country": "Canada",
+        "email": "sara.williams@example.com",
+        "skills": [
+            "Excel",
+            "Power BI",
+            "Data Analysis"
+        ],
+        "experience_years": 3,
+        "is_active": true
+    },
+    {
+        "id": 3,
+        "name": "Michael Brown",
+        "age": 35,
+        "country": "United Kingdom",
+        "email": "michael.brown@example.com",
+        "skills": [
+            "Python",
+            "Django",
+            "REST APIs"
+        ],
+        "experience_years": 8,
+        "is_active": false
+    },
+    {
+        "id": 4,
+        "name": "Emily Davis",
+        "age": 29,
+        "country": "Netherlands",
+        "email": "emily.davis@example.com",
+        "skills": [
+            "SQL",
+            "Tableau",
+            "Business Intelligence"
+        ],
+        "experience_years": 4,
+        "is_active": true
+    },
+    {
+        "id": 5,
+        "name": "Daniel Smith",
+        "age": 41,
+        "country": "United States",
+        "email": "daniel.smith@example.com",
+        "skills": [
+            "Python",
+            "Machine Learning",
+            "Data Engineering"
+        ],
+        "experience_years": 12,
+        "is_active": true
+    }
+]

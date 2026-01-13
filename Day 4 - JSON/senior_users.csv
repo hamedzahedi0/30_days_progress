@@ -1,0 +1,4 @@
+id,name,age,country,email,skills,experience_years,is_active
+1,Alex Johnson,32,Germany,alex.johnson@example.com,"['Python', 'SQL', 'Pandas']",6,True
+3,Michael Brown,35,United Kingdom,michael.brown@example.com,"['Python', 'Django', 'REST APIs']",8,False
+5,Daniel Smith,41,United States,daniel.smith@example.com,"['Python', 'Machine Learning', 'Data Engineering']",12,True
